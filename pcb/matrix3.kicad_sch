@@ -1,0 +1,6531 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b7361150-f6c7-4f5a-b47c-c293a9b12d9f")
+	(paper "A4")
+	(lib_symbols
+		(symbol "LED:WS2812B"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 5.08 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "WS2812B"
+				(at 1.27 -5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+				(at 2.54 -9.525 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "WS2812B_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "WS2812B_0_1"
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "WS2812B_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 17.78 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04f34f7e-a3b3-4108-b58f-ff44f8e4d7c6")
+	)
+	(junction
+		(at 88.9 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07a6e9fe-6a9f-4a52-a66e-7a8d30d625c9")
+	)
+	(junction
+		(at 62.23 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f47c71d-bb9b-4901-9cdf-747c23ddd377")
+	)
+	(junction
+		(at 92.71 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10d1d92d-8be6-404f-9f47-b78d470f62e4")
+	)
+	(junction
+		(at 88.9 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ec54c3d-88cc-4c5d-93b4-9c6295157e2f")
+	)
+	(junction
+		(at 41.91 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f292594-0dbe-4ffb-b41d-747a7999302b")
+	)
+	(junction
+		(at 41.91 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21442e6e-4605-4a5f-ad0a-f8604826e285")
+	)
+	(junction
+		(at 88.9 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "217756ca-37c1-48bd-bc23-dbe41fd21c6f")
+	)
+	(junction
+		(at 41.91 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22445f04-3bbd-4f83-8220-87fc4d6f1888")
+	)
+	(junction
+		(at 38.1 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c44e734-53a6-462c-b8ec-0d0352f1e53d")
+	)
+	(junction
+		(at 38.1 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fee70a3-91f3-44b6-a42c-70c9c6241986")
+	)
+	(junction
+		(at 38.1 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33ca9ebe-6523-4b13-b976-76ee7b1a692a")
+	)
+	(junction
+		(at 41.91 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36ec94f2-0b9d-45d2-ad1c-c8c305f3a94d")
+	)
+	(junction
+		(at 92.71 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39a31736-850c-44ab-a929-2e29c6ae5918")
+	)
+	(junction
+		(at 68.58 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c13ce7c-9c06-4237-a8a2-01b962c9dd1b")
+	)
+	(junction
+		(at 38.1 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e8ac45c-95b4-445d-b431-7a1891a5e4d8")
+	)
+	(junction
+		(at 17.78 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42deaa31-1651-4fb3-8b5b-664bad6abd77")
+	)
+	(junction
+		(at 62.23 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46c7f559-4e75-48b6-83cd-e4c3fb8b4434")
+	)
+	(junction
+		(at 113.03 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "48a1b7dc-907e-4699-b9f8-faec8945bd93")
+	)
+	(junction
+		(at 62.23 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f194539-de02-4d71-b502-25787817dd63")
+	)
+	(junction
+		(at 38.1 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "522e01ac-e64f-4d8d-9c25-696dcd1d7baa")
+	)
+	(junction
+		(at 41.91 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54aa7f9a-efe5-4e60-8026-3c69119cd1c9")
+	)
+	(junction
+		(at 92.71 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5576cde8-a183-4501-a869-544aaecfc7b6")
+	)
+	(junction
+		(at 92.71 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56cd9011-74b6-461a-a386-93abb2c91cad")
+	)
+	(junction
+		(at 68.58 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59b7a2f9-9f6a-493b-b378-4a6a29782e12")
+	)
+	(junction
+		(at 88.9 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ba575a5-c726-4482-ac11-95fe7f793a5f")
+	)
+	(junction
+		(at 92.71 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bbcccac-db10-473e-8d05-e561d67b20a6")
+	)
+	(junction
+		(at 17.78 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c433983-c006-481c-b489-9330a7ea9529")
+	)
+	(junction
+		(at 92.71 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f10ad39-e741-4361-8019-5622b6659621")
+	)
+	(junction
+		(at 88.9 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "609c29d6-2dbf-4d0c-8cd6-13ccc63879d3")
+	)
+	(junction
+		(at 68.58 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "692dc21b-938b-4aaa-9d64-f942d567678a")
+	)
+	(junction
+		(at 62.23 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cc806b4-7fb8-4426-8274-e10173d8b874")
+	)
+	(junction
+		(at 17.78 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d10ea0b-59a6-4b8f-97a9-e6c29953a096")
+	)
+	(junction
+		(at 17.78 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f92e379-5165-4d63-b0a1-ad7133fce12c")
+	)
+	(junction
+		(at 68.58 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7358a0d3-13b5-4b07-9d60-0bdcd98f2f4a")
+	)
+	(junction
+		(at 113.03 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82912ecd-89e3-4ef9-a3a7-72820795304c")
+	)
+	(junction
+		(at 17.78 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8452713f-64ab-4f56-91c5-99fec836cd41")
+	)
+	(junction
+		(at 17.78 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8630b9b1-acca-470d-9be0-ec766296e828")
+	)
+	(junction
+		(at 113.03 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8aa65526-a33f-47b0-8a6e-ea1c781aa87b")
+	)
+	(junction
+		(at 68.58 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e9bbb6f-9ff2-4f43-80a7-63a1ecafc833")
+	)
+	(junction
+		(at 62.23 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91dac5b0-39ac-4d1d-bcaa-60f9a458a962")
+	)
+	(junction
+		(at 17.78 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96931984-a5a8-478a-9db5-5a4457a4203e")
+	)
+	(junction
+		(at 62.23 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aad45d46-0337-4d81-85b6-f8dab4ad8c91")
+	)
+	(junction
+		(at 88.9 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac2d5f06-0b17-4fed-aebf-5852adfe6393")
+	)
+	(junction
+		(at 92.71 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ade9b7da-0e68-4720-a420-bf6b2c41c855")
+	)
+	(junction
+		(at 113.03 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b02aa8d6-c786-4599-ad6d-f61245b74569")
+	)
+	(junction
+		(at 113.03 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0dcd1b4-0d42-451e-9dc2-96a7f00b4e36")
+	)
+	(junction
+		(at 62.23 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b12556c9-36a4-46cc-bf4d-1813f3007a99")
+	)
+	(junction
+		(at 113.03 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b44328dc-6be8-48f4-bb33-d00f1a6dfbaf")
+	)
+	(junction
+		(at 38.1 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba05f025-f42b-484c-b34d-734b60f54cea")
+	)
+	(junction
+		(at 113.03 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bac4d7be-2d29-4335-b6d8-cbc26bb671de")
+	)
+	(junction
+		(at 38.1 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc334108-fe2b-49e0-90bb-8ab23d3ea128")
+	)
+	(junction
+		(at 113.03 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc38bd2a-e3fc-4c6c-846e-98bf38a2e279")
+	)
+	(junction
+		(at 38.1 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdddc2fb-8826-4dc7-87f2-e6f23c5cbf90")
+	)
+	(junction
+		(at 41.91 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdf30ce7-21e7-4876-9c62-a03ab3d5c0ab")
+	)
+	(junction
+		(at 17.78 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be036252-2d85-4fa4-8f6f-53b81f77f93b")
+	)
+	(junction
+		(at 41.91 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bea00235-2ffb-40e9-a107-59469762fc30")
+	)
+	(junction
+		(at 62.23 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1ab7f1e-b510-48c3-98fe-0c81a9e4aea8")
+	)
+	(junction
+		(at 62.23 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3830a18-061c-42c9-a638-aef29060797e")
+	)
+	(junction
+		(at 88.9 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c43eb0ca-7e88-46c5-b3a1-8ba1c6f80a6f")
+	)
+	(junction
+		(at 92.71 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca4ab5ec-80b4-4d8d-8251-8b1964455dc3")
+	)
+	(junction
+		(at 68.58 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d229c87a-7128-4ad8-9318-0564d47d5873")
+	)
+	(junction
+		(at 88.9 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d30d34e0-5775-48b1-b49c-da6c08d9fd32")
+	)
+	(junction
+		(at 113.03 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8c171eb-0193-42b1-8839-0828c32a1430")
+	)
+	(junction
+		(at 41.91 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da04c974-9e2b-4603-997a-9435f3927959")
+	)
+	(junction
+		(at 68.58 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de494712-3af0-4918-b87a-823dc0b86a16")
+	)
+	(junction
+		(at 41.91 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de76cfbd-d49a-4910-b59b-2bfdd091b193")
+	)
+	(junction
+		(at 88.9 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e088a2bb-08ca-46d9-9a0b-81e375e061ec")
+	)
+	(junction
+		(at 68.58 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2e64796-4082-4664-bcbf-492c5b5d0a0c")
+	)
+	(junction
+		(at 68.58 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e90d515d-5de5-44a8-a33c-263be2eb3fd5")
+	)
+	(junction
+		(at 38.1 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f738ce7c-4722-466f-872d-d691d304225f")
+	)
+	(junction
+		(at 92.71 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd43dede-37a2-45b5-bc85-045ed75b8b05")
+	)
+	(no_connect
+		(at 102.87 19.05)
+		(uuid "c3560ee5-9e64-4e06-ac7c-881d21f2dd4b")
+	)
+	(wire
+		(pts
+			(xy 78.74 105.41) (xy 78.74 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01d6601d-3bb3-4650-b5b2-8846a80a617c")
+	)
+	(wire
+		(pts
+			(xy 68.58 151.13) (xy 68.58 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03dff4ee-b643-44e4-93fa-5ae3344dad81")
+	)
+	(wire
+		(pts
+			(xy 62.23 44.45) (xy 59.69 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07ae0c54-abaf-4e0e-bfec-7a64cb4d08b0")
+	)
+	(wire
+		(pts
+			(xy 95.25 133.35) (xy 92.71 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0920cf4f-445d-4cdd-bff0-553eb71f5c7b")
+	)
+	(wire
+		(pts
+			(xy 27.94 176.53) (xy 27.94 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a58ddb6-3a20-407c-aa0c-081d2cfe75d5")
+	)
+	(wire
+		(pts
+			(xy 17.78 26.67) (xy 17.78 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ae0043f-1499-4cd4-ab76-d3cefb9bb406")
+	)
+	(wire
+		(pts
+			(xy 68.58 62.23) (xy 68.58 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ccf0af4-c8a5-4df8-90d9-c34f6e131f8c")
+	)
+	(wire
+		(pts
+			(xy 68.58 24.13) (xy 68.58 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0da9dea0-eab3-4ee5-a728-37d9c82d49b8")
+	)
+	(wire
+		(pts
+			(xy 92.71 133.35) (xy 92.71 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dca46fa-ea5f-4f64-89fa-a7ff5ca39454")
+	)
+	(wire
+		(pts
+			(xy 35.56 115.57) (xy 38.1 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0df58a05-b53e-4ad5-bc45-e9cbc067c4d8")
+	)
+	(wire
+		(pts
+			(xy 88.9 151.13) (xy 88.9 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5ef575-13bd-4587-9a6b-f179bc65a94d")
+	)
+	(wire
+		(pts
+			(xy 17.78 24.13) (xy 17.78 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f18d078-68f7-4080-b2e3-b84992cb92f4")
+	)
+	(wire
+		(pts
+			(xy 62.23 44.45) (xy 62.23 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10b1d665-666d-4ffd-aace-3caecf98dca0")
+	)
+	(wire
+		(pts
+			(xy 62.23 168.91) (xy 62.23 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "116dbdf3-2694-4714-a005-ce8212827abb")
+	)
+	(wire
+		(pts
+			(xy 68.58 44.45) (xy 68.58 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1239034f-45fc-4b62-9a64-a00a06a6013c")
+	)
+	(wire
+		(pts
+			(xy 52.07 72.39) (xy 52.07 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12b8f5b1-b9c3-4e35-bd1e-9309dcd80cf4")
+	)
+	(wire
+		(pts
+			(xy 62.23 97.79) (xy 59.69 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "147db6ed-901b-4978-ac2c-c2b5393725fe")
+	)
+	(wire
+		(pts
+			(xy 41.91 133.35) (xy 41.91 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1644cdea-57b9-4228-b7d2-4975477b6f4c")
+	)
+	(wire
+		(pts
+			(xy 88.9 168.91) (xy 88.9 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16feea4d-3880-4425-a7d7-1efb36654457")
+	)
+	(wire
+		(pts
+			(xy 113.03 80.01) (xy 110.49 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "173f426e-94c0-4855-a823-c15304344616")
+	)
+	(wire
+		(pts
+			(xy 110.49 186.69) (xy 113.03 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17957d8c-5064-4803-b7cc-e6ec868f9b89")
+	)
+	(wire
+		(pts
+			(xy 35.56 133.35) (xy 38.1 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1897af54-df06-43e0-87a4-630c75556f0d")
+	)
+	(wire
+		(pts
+			(xy 38.1 133.35) (xy 38.1 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194bd615-31d9-467b-8782-9eb92718a974")
+	)
+	(wire
+		(pts
+			(xy 95.25 168.91) (xy 92.71 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cde4fab-8ea9-4160-bb3a-09d431ef706b")
+	)
+	(wire
+		(pts
+			(xy 113.03 115.57) (xy 113.03 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1da13288-d99d-4101-8c57-662664ac694e")
+	)
+	(wire
+		(pts
+			(xy 86.36 97.79) (xy 88.9 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f14d217-689f-43cc-b23c-fc58e09ea185")
+	)
+	(wire
+		(pts
+			(xy 95.25 26.67) (xy 92.71 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23bc7103-2da9-4cbc-9f02-ad9885186293")
+	)
+	(wire
+		(pts
+			(xy 62.23 26.67) (xy 59.69 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27459d78-1a9c-48a5-82e7-7369b1ede16a")
+	)
+	(wire
+		(pts
+			(xy 71.12 26.67) (xy 68.58 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d9afea-e755-4ae8-9045-13ba026f43a2")
+	)
+	(wire
+		(pts
+			(xy 68.58 168.91) (xy 71.12 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30b668d2-a3c7-432c-a19f-8e5133849967")
+	)
+	(wire
+		(pts
+			(xy 52.07 15.24) (xy 52.07 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34452fe5-3f29-421d-a758-ab86dd224a7f")
+	)
+	(wire
+		(pts
+			(xy 68.58 168.91) (xy 68.58 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "356f50c7-a87f-42bc-a9be-e0a00df42ae4")
+	)
+	(wire
+		(pts
+			(xy 27.94 69.85) (xy 27.94 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36414b98-1f7a-42e1-b134-e191ae786bea")
+	)
+	(wire
+		(pts
+			(xy 17.78 115.57) (xy 17.78 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "381170d6-74de-4704-bf45-9c072208af9a")
+	)
+	(wire
+		(pts
+			(xy 62.23 151.13) (xy 59.69 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38a8000c-1502-437d-aa10-a3180673d3c0")
+	)
+	(wire
+		(pts
+			(xy 102.87 194.31) (xy 102.87 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cef2a8a-d0c1-465a-83f2-a5f989093ec7")
+	)
+	(wire
+		(pts
+			(xy 95.25 97.79) (xy 92.71 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e6e8085-31d3-4dec-b55a-5e3fcd65259a")
+	)
+	(wire
+		(pts
+			(xy 17.78 80.01) (xy 17.78 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f351a57-ecb2-46a6-91d2-1537e1109c9d")
+	)
+	(wire
+		(pts
+			(xy 113.03 168.91) (xy 110.49 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41142514-dde5-4a80-8c9d-eeba92ed607b")
+	)
+	(wire
+		(pts
+			(xy 102.87 143.51) (xy 102.87 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "418a3a9e-10b7-482b-b46a-e48133685c12")
+	)
+	(wire
+		(pts
+			(xy 41.91 186.69) (xy 41.91 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43621b5b-15f0-4c08-a5e8-c9f5367c5266")
+	)
+	(wire
+		(pts
+			(xy 35.56 97.79) (xy 38.1 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45da7fe9-d258-479a-a0c6-c6eae20d6e61")
+	)
+	(wire
+		(pts
+			(xy 41.91 80.01) (xy 41.91 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ab1b052-e8d4-4413-94f1-af5bdd20b0fd")
+	)
+	(wire
+		(pts
+			(xy 17.78 133.35) (xy 17.78 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4af81b65-8bf6-47cf-8e69-ef091bb798b0")
+	)
+	(wire
+		(pts
+			(xy 27.94 196.85) (xy 27.94 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8e570c-d91c-4089-83cc-d59a4623a512")
+	)
+	(wire
+		(pts
+			(xy 78.74 158.75) (xy 78.74 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ec20e96-99d9-454a-bca5-a570e1aab6a5")
+	)
+	(wire
+		(pts
+			(xy 35.56 168.91) (xy 38.1 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4efdaf6c-4318-4e03-b9d0-948ead349d0f")
+	)
+	(wire
+		(pts
+			(xy 78.74 69.85) (xy 78.74 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50034b57-3c29-40f2-977b-54275a382dd9")
+	)
+	(wire
+		(pts
+			(xy 38.1 186.69) (xy 35.56 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "502a58e8-e53b-4eb7-89ab-89ca8b0347ae")
+	)
+	(wire
+		(pts
+			(xy 62.23 80.01) (xy 62.23 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5181a77f-0d2a-4dfd-875b-29728d5e4130")
+	)
+	(wire
+		(pts
+			(xy 38.1 62.23) (xy 38.1 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d923dd-a5ff-4c03-a147-d166ff848335")
+	)
+	(wire
+		(pts
+			(xy 86.36 26.67) (xy 88.9 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51fca040-7dfa-425e-8381-ca8c67e5ca69")
+	)
+	(wire
+		(pts
+			(xy 17.78 115.57) (xy 20.32 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52156abb-9fbf-4b68-ab2d-3cac20a4fde6")
+	)
+	(wire
+		(pts
+			(xy 38.1 44.45) (xy 38.1 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5301b0a1-18d8-4aca-83fb-365c401d609d")
+	)
+	(wire
+		(pts
+			(xy 17.78 186.69) (xy 20.32 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53470f4a-e49b-488b-9dc5-175d8b436027")
+	)
+	(wire
+		(pts
+			(xy 86.36 62.23) (xy 88.9 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54bba1d0-ac8d-43ed-a6fc-d9c18495bf20")
+	)
+	(wire
+		(pts
+			(xy 92.71 115.57) (xy 92.71 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56660d46-7727-4333-80f0-a3dfa833b889")
+	)
+	(wire
+		(pts
+			(xy 41.91 115.57) (xy 41.91 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5771e804-c2c1-4ce7-9e91-0fe058833e85")
+	)
+	(wire
+		(pts
+			(xy 113.03 62.23) (xy 110.49 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57bdb6fe-99cd-4ce3-b785-5e7ca0fa7ae2")
+	)
+	(wire
+		(pts
+			(xy 27.94 105.41) (xy 27.94 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57de2377-5397-4a3e-a365-0c6b1facd7bb")
+	)
+	(wire
+		(pts
+			(xy 88.9 186.69) (xy 88.9 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58329ed7-88bf-409f-9997-97ec1b985bf7")
+	)
+	(wire
+		(pts
+			(xy 52.07 179.07) (xy 52.07 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58b00b49-b777-442c-971f-979cc1090249")
+	)
+	(wire
+		(pts
+			(xy 62.23 168.91) (xy 59.69 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5932dfd2-2d73-4b08-88da-2805cfd04578")
+	)
+	(wire
+		(pts
+			(xy 17.78 168.91) (xy 20.32 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59a7792d-d36b-42b2-a780-5465f2018acd")
+	)
+	(wire
+		(pts
+			(xy 92.71 80.01) (xy 92.71 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac301db-8aa9-4a21-a7fc-850f99190a50")
+	)
+	(wire
+		(pts
+			(xy 88.9 186.69) (xy 86.36 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ae3cc9d-b2a2-4903-bf20-14bb1a5eec7b")
+	)
+	(wire
+		(pts
+			(xy 102.87 72.39) (xy 102.87 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2b847c-9631-4f12-b73f-abf795f40449")
+	)
+	(wire
+		(pts
+			(xy 62.23 80.01) (xy 59.69 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5be86c6a-1585-4f57-96aa-2c08433066d4")
+	)
+	(wire
+		(pts
+			(xy 92.71 97.79) (xy 92.71 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cbbbc8f-de22-46c9-b028-4593d802671e")
+	)
+	(wire
+		(pts
+			(xy 68.58 97.79) (xy 68.58 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cdfcd19-331b-44aa-b589-d9655061f7bf")
+	)
+	(wire
+		(pts
+			(xy 17.78 80.01) (xy 20.32 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d694167-295f-4718-8661-bd1390afcedd")
+	)
+	(wire
+		(pts
+			(xy 62.23 24.13) (xy 62.23 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dfc7d5b-e94c-4290-8687-3959aadae155")
+	)
+	(wire
+		(pts
+			(xy 17.78 151.13) (xy 20.32 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e2bc276-2ef5-4e1b-b7a2-f4f511ab3ad0")
+	)
+	(wire
+		(pts
+			(xy 86.36 80.01) (xy 88.9 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee35d2c-4e05-4e51-8a53-07c714b5fd89")
+	)
+	(wire
+		(pts
+			(xy 78.74 52.07) (xy 78.74 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60718e1c-c368-437d-a4d2-7f411ace0a16")
+	)
+	(wire
+		(pts
+			(xy 62.23 133.35) (xy 62.23 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "647288e3-45cf-4c00-b3c8-af212e39921d")
+	)
+	(wire
+		(pts
+			(xy 38.1 186.69) (xy 38.1 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "661f3b7c-a033-4f8c-b8ff-ec9c5df242a7")
+	)
+	(wire
+		(pts
+			(xy 86.36 168.91) (xy 88.9 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68353c2d-81c2-49de-a8c8-afeaa05baa84")
+	)
+	(wire
+		(pts
+			(xy 102.87 125.73) (xy 102.87 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "694f50da-709d-4ae5-84b0-9bc48567f9e0")
+	)
+	(wire
+		(pts
+			(xy 35.56 62.23) (xy 38.1 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aaece0d-f364-411e-86c5-534e35646b71")
+	)
+	(wire
+		(pts
+			(xy 68.58 62.23) (xy 71.12 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c0eae5f-08e8-42f1-b3a6-accc958e459d")
+	)
+	(wire
+		(pts
+			(xy 102.87 161.29) (xy 102.87 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d405523-4adf-43e6-b3bb-15f2f27a32bb")
+	)
+	(wire
+		(pts
+			(xy 86.36 133.35) (xy 88.9 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e777e75-c573-44b3-9a15-f9b81db0a4af")
+	)
+	(wire
+		(pts
+			(xy 113.03 151.13) (xy 113.03 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71edaa27-2ae2-4c0e-9bf1-d5ebd4dc331f")
+	)
+	(wire
+		(pts
+			(xy 17.78 97.79) (xy 17.78 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73b7edcd-eded-425d-8ccf-943a40b13be7")
+	)
+	(wire
+		(pts
+			(xy 27.94 34.29) (xy 27.94 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7429f481-eec9-4efd-a819-f70545729e5d")
+	)
+	(wire
+		(pts
+			(xy 52.07 15.24) (xy 78.74 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "746f9da0-824e-4993-81f0-6dbf602c822d")
+	)
+	(wire
+		(pts
+			(xy 68.58 97.79) (xy 71.12 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "747a142f-b634-4607-97d2-7444540b6107")
+	)
+	(wire
+		(pts
+			(xy 52.07 54.61) (xy 52.07 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78480522-f223-4133-985d-7e0d4e5b1d64")
+	)
+	(wire
+		(pts
+			(xy 35.56 44.45) (xy 38.1 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78839afe-81fa-4e83-9b2a-6d76adef7a3c")
+	)
+	(wire
+		(pts
+			(xy 68.58 115.57) (xy 68.58 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78fb2cdd-c327-4ae7-a300-325766026752")
+	)
+	(wire
+		(pts
+			(xy 102.87 36.83) (xy 102.87 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b6d0f15-a388-48b1-b7d3-87e2bc82cf79")
+	)
+	(wire
+		(pts
+			(xy 62.23 115.57) (xy 62.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc8aa04-6dc4-44a0-bf62-e296cc276a3d")
+	)
+	(wire
+		(pts
+			(xy 35.56 26.67) (xy 38.1 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c63cb2e-dab0-4091-a12e-070e16a0b88b")
+	)
+	(wire
+		(pts
+			(xy 68.58 186.69) (xy 71.12 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fa73550-9102-4bcc-8cc2-8c1bac2d99cb")
+	)
+	(wire
+		(pts
+			(xy 38.1 168.91) (xy 38.1 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803a1f01-1beb-44de-8257-8d6ac8f70b66")
+	)
+	(wire
+		(pts
+			(xy 95.25 44.45) (xy 92.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82989e9c-650c-4adf-90b3-ccdd59c7e108")
+	)
+	(wire
+		(pts
+			(xy 17.78 62.23) (xy 20.32 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84483969-88ac-4ddc-ae92-0435b2ba4de5")
+	)
+	(wire
+		(pts
+			(xy 68.58 133.35) (xy 68.58 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8570b6de-79dd-4b53-a644-e491efd79ad1")
+	)
+	(wire
+		(pts
+			(xy 62.23 115.57) (xy 59.69 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85a6e95b-d7db-41be-b5f6-6cdf04ecebe8")
+	)
+	(wire
+		(pts
+			(xy 62.23 62.23) (xy 59.69 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85a8ce27-d549-46fb-b811-fed4d22abd5f")
+	)
+	(wire
+		(pts
+			(xy 27.94 52.07) (xy 27.94 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "886e67dc-b540-4e09-997b-e6540bc9184b")
+	)
+	(wire
+		(pts
+			(xy 113.03 44.45) (xy 113.03 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aed5113-23ab-4a49-8fec-9506534e25de")
+	)
+	(wire
+		(pts
+			(xy 95.25 115.57) (xy 92.71 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b882000-44e1-4512-a98f-229e11c1d019")
+	)
+	(wire
+		(pts
+			(xy 68.58 80.01) (xy 68.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c542067-19f6-4f1b-9c0f-6297491acfbb")
+	)
+	(wire
+		(pts
+			(xy 78.74 123.19) (xy 78.74 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "915a9b51-b245-4ed3-8d5f-5a561889db91")
+	)
+	(wire
+		(pts
+			(xy 17.78 44.45) (xy 20.32 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95651c4d-8eda-4015-864c-a3f096ae81f2")
+	)
+	(wire
+		(pts
+			(xy 44.45 151.13) (xy 41.91 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "957bf123-19bd-4e02-8a01-73136daf6ee7")
+	)
+	(wire
+		(pts
+			(xy 41.91 62.23) (xy 41.91 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b3a8ba-eba7-4ab2-9f37-e3d0f9625298")
+	)
+	(wire
+		(pts
+			(xy 92.71 151.13) (xy 92.71 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f49db2-0f02-417f-b315-58e31b6cb727")
+	)
+	(wire
+		(pts
+			(xy 86.36 44.45) (xy 88.9 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a39ca01-6588-495f-8bee-1e013c4b9dc2")
+	)
+	(wire
+		(pts
+			(xy 102.87 196.85) (xy 78.74 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a779543-117c-4d95-aa19-1bb53e293544")
+	)
+	(wire
+		(pts
+			(xy 52.07 107.95) (xy 52.07 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9afa6e33-71e0-4b9f-adcd-1f944528d813")
+	)
+	(wire
+		(pts
+			(xy 68.58 115.57) (xy 71.12 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4a2278-38c9-42f0-aa5d-24d2fb37a0a7")
+	)
+	(wire
+		(pts
+			(xy 44.45 133.35) (xy 41.91 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a109375c-d60f-4f3d-a806-7314752d2f68")
+	)
+	(wire
+		(pts
+			(xy 102.87 90.17) (xy 102.87 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2277b0c-9184-4794-96b9-b20eebdf43ab")
+	)
+	(wire
+		(pts
+			(xy 17.78 97.79) (xy 20.32 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a239eeb5-a664-4638-8e2b-c6014bba4e85")
+	)
+	(wire
+		(pts
+			(xy 52.07 90.17) (xy 52.07 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2e18d65-1d6e-496d-829c-fb482a7337ba")
+	)
+	(wire
+		(pts
+			(xy 27.94 123.19) (xy 27.94 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a30021f1-4e30-4f03-8556-c78e5b4b9b24")
+	)
+	(wire
+		(pts
+			(xy 102.87 107.95) (xy 102.87 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3b8c897-c873-4b37-8a73-20e998c7eb6b")
+	)
+	(wire
+		(pts
+			(xy 113.03 97.79) (xy 113.03 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3bfe851-aa75-441a-a021-24e81ddd1c9b")
+	)
+	(wire
+		(pts
+			(xy 78.74 34.29) (xy 78.74 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a832de1f-5720-4f89-b3c2-2c0e2867ff00")
+	)
+	(wire
+		(pts
+			(xy 52.07 36.83) (xy 52.07 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a898b2c3-2ea7-44ad-9d8e-f648c1ffa147")
+	)
+	(wire
+		(pts
+			(xy 95.25 80.01) (xy 92.71 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8c73648-89cd-4f3c-9df0-2ffbaac90df9")
+	)
+	(wire
+		(pts
+			(xy 52.07 161.29) (xy 52.07 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9cfddbe-6b8e-4e36-993e-6235c982525b")
+	)
+	(wire
+		(pts
+			(xy 113.03 133.35) (xy 113.03 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa1ee7ba-3af5-4529-8039-c1c4d64b3e7f")
+	)
+	(wire
+		(pts
+			(xy 88.9 62.23) (xy 88.9 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab9ca83d-2720-4f40-8eb6-e619337e9ff2")
+	)
+	(wire
+		(pts
+			(xy 44.45 44.45) (xy 41.91 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac3cedfe-7dbc-4151-994b-be9e8fbb4533")
+	)
+	(wire
+		(pts
+			(xy 27.94 19.05) (xy 27.94 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeda6b9f-88f8-4f3c-84c1-28b7837f80ed")
+	)
+	(wire
+		(pts
+			(xy 95.25 186.69) (xy 92.71 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17ce500-2913-4748-81e6-01415ee851a2")
+	)
+	(wire
+		(pts
+			(xy 92.71 168.91) (xy 92.71 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1ba430c-df66-4a41-8b24-fcfd1f929c41")
+	)
+	(wire
+		(pts
+			(xy 68.58 151.13) (xy 71.12 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1d4a63a-f63e-4180-96e7-d3f6c21afb63")
+	)
+	(wire
+		(pts
+			(xy 102.87 54.61) (xy 102.87 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b21e2045-bf1d-4744-a117-2a81b37d5524")
+	)
+	(wire
+		(pts
+			(xy 113.03 44.45) (xy 110.49 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2857496-f856-44b8-9c9e-cffff44fdd29")
+	)
+	(wire
+		(pts
+			(xy 17.78 133.35) (xy 20.32 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b50cce90-6f0d-41fe-958e-fa026edfc97d")
+	)
+	(wire
+		(pts
+			(xy 102.87 179.07) (xy 102.87 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5697f7f-c855-411b-aee1-a2b1eafc3fae")
+	)
+	(wire
+		(pts
+			(xy 95.25 62.23) (xy 92.71 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7d41a6f-46a4-454e-af12-8d44cc424d23")
+	)
+	(wire
+		(pts
+			(xy 38.1 151.13) (xy 38.1 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8118aa7-4890-48f3-a6aa-8f0197ae9f9e")
+	)
+	(wire
+		(pts
+			(xy 113.03 26.67) (xy 110.49 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b858b2f6-f9de-4235-8b5d-440705c61211")
+	)
+	(wire
+		(pts
+			(xy 92.71 62.23) (xy 92.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9b71ff2-2aaa-4582-a36b-5fe9ad430545")
+	)
+	(wire
+		(pts
+			(xy 59.69 186.69) (xy 62.23 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb2497ff-19f6-4fbf-90ce-0cf9a6a125c3")
+	)
+	(wire
+		(pts
+			(xy 62.23 151.13) (xy 62.23 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc5f294f-b72e-4b16-acbf-87be3224f952")
+	)
+	(wire
+		(pts
+			(xy 17.78 168.91) (xy 17.78 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcad0186-ab72-467f-91aa-7e096cdc99f2")
+	)
+	(wire
+		(pts
+			(xy 17.78 62.23) (xy 17.78 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be3c7e5b-7443-4c6d-813c-30fa0d24e857")
+	)
+	(wire
+		(pts
+			(xy 62.23 133.35) (xy 59.69 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf814495-99ee-424b-9e77-61f127c3a871")
+	)
+	(wire
+		(pts
+			(xy 38.1 97.79) (xy 38.1 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c318ce2d-e54c-4932-a3a4-5b4ecb05e7cc")
+	)
+	(wire
+		(pts
+			(xy 38.1 26.67) (xy 38.1 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49eee03-9cd0-4266-bdc5-03f5de97c62b")
+	)
+	(wire
+		(pts
+			(xy 113.03 97.79) (xy 110.49 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c505e9e4-f629-4b34-80e7-8b8428762541")
+	)
+	(wire
+		(pts
+			(xy 78.74 140.97) (xy 78.74 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5b14780-6ab7-409a-9ea5-5cb881ae9526")
+	)
+	(wire
+		(pts
+			(xy 113.03 115.57) (xy 110.49 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5c23768-90d0-4d0d-a2d1-12d594f26fe5")
+	)
+	(wire
+		(pts
+			(xy 95.25 151.13) (xy 92.71 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c80edc9a-07e2-438c-a76d-c61af5375ee9")
+	)
+	(wire
+		(pts
+			(xy 41.91 168.91) (xy 41.91 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8bcc7a9-c5f1-477f-a568-9262a5aeedd6")
+	)
+	(wire
+		(pts
+			(xy 44.45 115.57) (xy 41.91 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9871a61-5946-4cbd-aec9-1b059485a2f5")
+	)
+	(wire
+		(pts
+			(xy 52.07 143.51) (xy 52.07 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9d4a677-f838-4e50-ace9-fa261f98ad66")
+	)
+	(wire
+		(pts
+			(xy 44.45 62.23) (xy 41.91 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca2cc9b6-bb96-42da-bb9c-2b206fbdfe1b")
+	)
+	(wire
+		(pts
+			(xy 27.94 15.24) (xy 24.13 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbbbdbdf-61fb-47d8-b374-c875bb52247e")
+	)
+	(wire
+		(pts
+			(xy 38.1 115.57) (xy 38.1 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccca28ec-599e-42f8-ba5e-cd555c797e07")
+	)
+	(wire
+		(pts
+			(xy 78.74 176.53) (xy 78.74 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceb86e5e-b46e-420d-b9fb-ee9ef99f185f")
+	)
+	(wire
+		(pts
+			(xy 41.91 151.13) (xy 41.91 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfc99839-9487-4f1e-bd35-727dbafa5c19")
+	)
+	(wire
+		(pts
+			(xy 41.91 26.67) (xy 41.91 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd58a7e-2716-4aec-a199-c854db4504c2")
+	)
+	(wire
+		(pts
+			(xy 113.03 133.35) (xy 110.49 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0267674-0313-4cfd-a663-a8e09c0fbb76")
+	)
+	(wire
+		(pts
+			(xy 52.07 196.85) (xy 27.94 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0e105df-8a0d-4c03-83e7-9c5590555fbe")
+	)
+	(wire
+		(pts
+			(xy 17.78 44.45) (xy 17.78 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0e13a37-3494-47cd-8156-d8be931b14b4")
+	)
+	(wire
+		(pts
+			(xy 78.74 87.63) (xy 78.74 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3596095-fcbd-472f-9bb3-a29fc595ed6f")
+	)
+	(wire
+		(pts
+			(xy 68.58 133.35) (xy 71.12 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d509ebb2-6861-4a95-928d-5f5e1c69a7fe")
+	)
+	(wire
+		(pts
+			(xy 62.23 62.23) (xy 62.23 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d811dfa6-0688-4910-bd7e-a7f50fef2745")
+	)
+	(wire
+		(pts
+			(xy 20.32 26.67) (xy 17.78 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8727088-9532-40be-b800-6575583602f3")
+	)
+	(wire
+		(pts
+			(xy 62.23 186.69) (xy 62.23 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e06116-8203-46db-b153-02f87dc8cc4d")
+	)
+	(wire
+		(pts
+			(xy 27.94 87.63) (xy 27.94 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9400d9e-49e7-4eb6-850d-715dc13200e7")
+	)
+	(wire
+		(pts
+			(xy 78.74 196.85) (xy 78.74 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d97111cd-cda2-4a2f-a266-47fcbe0a88af")
+	)
+	(wire
+		(pts
+			(xy 92.71 186.69) (xy 92.71 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da56d603-7751-4d63-aa1b-41b1ded34b51")
+	)
+	(wire
+		(pts
+			(xy 41.91 97.79) (xy 41.91 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da76ef45-3934-4017-ad65-dbac54d28cfd")
+	)
+	(wire
+		(pts
+			(xy 88.9 44.45) (xy 88.9 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4045e4-f314-4e98-aba4-91cc2556ee35")
+	)
+	(wire
+		(pts
+			(xy 35.56 80.01) (xy 38.1 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deda32b9-df7f-47f9-a5ac-ab764328763e")
+	)
+	(wire
+		(pts
+			(xy 68.58 44.45) (xy 71.12 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df16e68a-4f35-4c05-adb6-34a57cab55ff")
+	)
+	(wire
+		(pts
+			(xy 44.45 80.01) (xy 41.91 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df3033a2-9e95-4cc0-acb9-930a33cafb0a")
+	)
+	(wire
+		(pts
+			(xy 113.03 24.13) (xy 113.03 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0587cdf-8d55-49ea-9e64-1f99f85a0774")
+	)
+	(wire
+		(pts
+			(xy 88.9 97.79) (xy 88.9 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e06595cd-3e96-4f5c-9e08-ce79af146fe8")
+	)
+	(wire
+		(pts
+			(xy 88.9 80.01) (xy 88.9 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e16df3d3-b99a-4d2d-94fd-5298210c2888")
+	)
+	(wire
+		(pts
+			(xy 113.03 186.69) (xy 113.03 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e19fc166-1da0-4f48-a7c2-9aa86615ef98")
+	)
+	(wire
+		(pts
+			(xy 88.9 115.57) (xy 88.9 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1fe024b-6708-4cfd-9bb1-1be5fdc77419")
+	)
+	(wire
+		(pts
+			(xy 44.45 26.67) (xy 41.91 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2504171-f6bd-4375-908a-c2ed0b2cc3d1")
+	)
+	(wire
+		(pts
+			(xy 44.45 168.91) (xy 41.91 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f68bd3-4ce9-4444-8a13-f709458c2330")
+	)
+	(wire
+		(pts
+			(xy 68.58 80.01) (xy 71.12 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37c041a-0602-4af6-8de8-0d2d5b99e793")
+	)
+	(wire
+		(pts
+			(xy 113.03 168.91) (xy 113.03 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e44c34e4-50dc-400c-8392-23b3b45e1c39")
+	)
+	(wire
+		(pts
+			(xy 52.07 125.73) (xy 52.07 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e67fed69-f8af-436a-abdd-7aec0acb9432")
+	)
+	(wire
+		(pts
+			(xy 17.78 151.13) (xy 17.78 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6b11d8e-e196-4454-be71-2a32777bdff2")
+	)
+	(wire
+		(pts
+			(xy 44.45 186.69) (xy 41.91 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e705ff22-dd86-45f6-83e7-05e02e125e5d")
+	)
+	(wire
+		(pts
+			(xy 52.07 194.31) (xy 52.07 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea65db80-b5ae-4eda-b2e9-dc74c44940cd")
+	)
+	(wire
+		(pts
+			(xy 78.74 19.05) (xy 78.74 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb57a5e9-a00b-4f94-af4c-7a7d0747bc35")
+	)
+	(wire
+		(pts
+			(xy 86.36 151.13) (xy 88.9 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec15355c-7216-451c-97d1-8bde73920531")
+	)
+	(wire
+		(pts
+			(xy 92.71 186.69) (xy 92.71 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede14ffd-4d01-4313-bf5e-2df6d324d7c7")
+	)
+	(wire
+		(pts
+			(xy 68.58 26.67) (xy 68.58 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efe402e8-cabf-4b3a-9c1f-81edc59fc5f3")
+	)
+	(wire
+		(pts
+			(xy 41.91 186.69) (xy 41.91 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f93e14-7bda-49fa-9cd8-76a123281854")
+	)
+	(wire
+		(pts
+			(xy 92.71 26.67) (xy 92.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f156f1c5-b043-47c8-83ac-6d42f7736020")
+	)
+	(wire
+		(pts
+			(xy 38.1 80.01) (xy 38.1 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2fb2018-204d-4a67-9fef-b44e939f2120")
+	)
+	(wire
+		(pts
+			(xy 44.45 97.79) (xy 41.91 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3002886-a61e-4e5c-b107-f42e64ff94d4")
+	)
+	(wire
+		(pts
+			(xy 113.03 62.23) (xy 113.03 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3ed6725-d1c5-40dd-a13f-7bc62bc10e7d")
+	)
+	(wire
+		(pts
+			(xy 113.03 151.13) (xy 110.49 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6be98e4-f4a0-40d2-9baf-84ae09e876bc")
+	)
+	(wire
+		(pts
+			(xy 86.36 115.57) (xy 88.9 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6d65dfe-405a-44a2-bf69-94f2d2b3865a")
+	)
+	(wire
+		(pts
+			(xy 88.9 26.67) (xy 88.9 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9b08852-9eb7-4dd0-ae81-33d09d1c1b0f")
+	)
+	(wire
+		(pts
+			(xy 113.03 80.01) (xy 113.03 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac1116d-2a03-41f4-be90-76d47ef791df")
+	)
+	(wire
+		(pts
+			(xy 62.23 97.79) (xy 62.23 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba0de52-5feb-4887-a42c-d31aaccd82fa")
+	)
+	(wire
+		(pts
+			(xy 27.94 158.75) (xy 27.94 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc206c9b-583e-409b-8b22-2638dc84222b")
+	)
+	(wire
+		(pts
+			(xy 35.56 151.13) (xy 38.1 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc76290b-2c49-4f05-a18e-834c6e891854")
+	)
+	(wire
+		(pts
+			(xy 27.94 140.97) (xy 27.94 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd2fc588-4677-4025-b3d9-5543ca76ee02")
+	)
+	(wire
+		(pts
+			(xy 88.9 133.35) (xy 88.9 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3358c3-ebf4-4efc-a019-5cf0673c29c1")
+	)
+	(hierarchical_label "MATRIX_3"
+		(shape input)
+		(at 24.13 15.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "856af72b-ebbe-42de-a297-d62223d8a4e5")
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 115.57 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "019f7848-6793-42a3-a91d-1ae547996452")
+		(property "Reference" "D87"
+			(at 33.274 106.172 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 108.712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "36a7aad7-ff09-4929-914f-5f54e7712648")
+		)
+		(pin "4"
+			(uuid "0ca1f12d-1176-49e5-848e-969a2f476f68")
+		)
+		(pin "2"
+			(uuid "e0dc16fa-c5c0-4c36-b3bd-9e3c0a7b0191")
+		)
+		(pin "3"
+			(uuid "9b0bb95e-fb46-4289-bb2a-0e4dc4f13e3b")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 68.58 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "044f134a-74f3-4147-8d4e-f63d5ada01d2")
+		(property "Reference" "#PWR044"
+			(at 68.58 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 68.58 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 68.58 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cca1b0dd-02de-47ba-961f-41669d944bb6")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 115.57 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10d5096d-061c-43a0-bf6b-3504be508203")
+		(property "Reference" "D117"
+			(at 108.204 108.712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 106.172 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8fd5f1a2-2d09-49cf-8840-9ae47cebef3d")
+		)
+		(pin "4"
+			(uuid "71f8d14f-1d24-482f-b0ca-25f85f4e225c")
+		)
+		(pin "2"
+			(uuid "86ed9823-3bb6-49c9-bcd6-d77fb343e645")
+		)
+		(pin "3"
+			(uuid "eae0aca8-92d2-443b-9551-4e8415d38147")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 62.23 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "12fd73c9-43fe-4351-b15a-a7dfdc5edf97")
+		(property "Reference" "D114"
+			(at 108.204 55.372 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 52.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5bf7e400-60a6-4189-854a-2128f05e8ba3")
+		)
+		(pin "4"
+			(uuid "dc13a91c-edbb-4ab2-bc82-8d7dc9950e53")
+		)
+		(pin "2"
+			(uuid "aaf154c3-374e-48c1-8b76-6b49d8fa44dc")
+		)
+		(pin "3"
+			(uuid "4ef75f51-bb3b-4ac9-a430-1cbd9e89074e")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 80.01 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18a2e654-a00c-4d65-847e-1e6d5df75db0")
+		(property "Reference" "D105"
+			(at 84.074 70.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 73.152 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a8938a5d-bf27-4e1d-a880-fc78ea781c75")
+		)
+		(pin "4"
+			(uuid "9df1efcb-7463-4cc7-bf00-1e586e556313")
+		)
+		(pin "2"
+			(uuid "c2b57385-01aa-43d2-9654-af4608b865a9")
+		)
+		(pin "3"
+			(uuid "856a3808-97b7-41f3-b6d0-efedc5637dc8")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 151.13 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "29f89017-2be7-43c8-8817-fe8fdba9c13a")
+		(property "Reference" "D109"
+			(at 84.074 141.732 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 144.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2221d236-3890-4a08-b402-4d38613fb7ca")
+		)
+		(pin "4"
+			(uuid "7e67e75a-9a8c-4076-8e11-86988c21b8e3")
+		)
+		(pin "2"
+			(uuid "dadcd04d-c3cf-41e7-9838-48b687fc4dfc")
+		)
+		(pin "3"
+			(uuid "bbf21a6c-746c-4333-a353-ed0afd3cc6bf")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 151.13 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ad6c14c-56a4-4a25-8012-a70726f75aad")
+		(property "Reference" "D89"
+			(at 33.274 141.732 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 144.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "abefb676-64bd-404f-ab44-1d32daf9c7b8")
+		)
+		(pin "4"
+			(uuid "3565e8e0-31e7-4820-8fa9-e6e19c4188a9")
+		)
+		(pin "2"
+			(uuid "b8c16d1b-8e21-429a-b040-19207b69c8e6")
+		)
+		(pin "3"
+			(uuid "76f5914b-c197-49f8-bb49-73714c32aec4")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 133.35 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "348efab2-3919-4edf-b81e-5580de42bcf0")
+		(property "Reference" "D118"
+			(at 108.204 126.492 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 123.952 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "08ae3c18-caac-4eef-8ef0-e9c715fa3181")
+		)
+		(pin "4"
+			(uuid "ba8172f9-f2cc-494c-8dc9-c057f1f1bf5a")
+		)
+		(pin "2"
+			(uuid "23c6590e-a906-4493-88c7-8336955d6a76")
+		)
+		(pin "3"
+			(uuid "90c9e01b-67ad-4080-a57f-17dde092fe54")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 44.45 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "387a0d4d-7e7e-4eee-a615-92c4d5b216c4")
+		(property "Reference" "D103"
+			(at 84.074 35.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 37.592 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e60bfe11-87ee-49b8-984e-af85d4aa733e")
+		)
+		(pin "4"
+			(uuid "0330c12d-e14c-47be-b6e8-22130fac16cd")
+		)
+		(pin "2"
+			(uuid "7ef82b49-baaa-4d96-a59b-47d9b3cf3b5e")
+		)
+		(pin "3"
+			(uuid "0b1c54d0-7d56-47de-90a7-a8f00f09faaf")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 26.67 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d8a4711-f6d5-41cc-9ed7-4ce63f907349")
+		(property "Reference" "D82"
+			(at 33.274 17.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 19.812 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cbadc263-78d3-4014-ae43-96c1a504167d")
+		)
+		(pin "4"
+			(uuid "921b8882-1456-4fbc-8771-12d5cbb95288")
+		)
+		(pin "2"
+			(uuid "1c1e4fc7-a304-479a-b1f9-f27ca2aa4c6b")
+		)
+		(pin "3"
+			(uuid "63e7ba1f-6fc2-45f4-8477-ead7648d9696")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 151.13 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3db0ec96-de15-40d1-b2d6-1fa206007ffb")
+		(property "Reference" "D119"
+			(at 108.204 144.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 141.732 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c71d1166-4c9a-4c60-96f4-e04e6e1c9aca")
+		)
+		(pin "4"
+			(uuid "266665ce-740d-4eab-b3cc-c6a4a6db9bce")
+		)
+		(pin "2"
+			(uuid "55aab0ce-7a12-411a-9226-f2d31acb22cc")
+		)
+		(pin "3"
+			(uuid "9ea79be0-4ae0-4636-9526-1b8d19861517")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 186.69 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "438bb836-45fc-492b-86d6-d9ae4416fa40")
+		(property "Reference" "D91"
+			(at 33.274 177.292 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 179.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e8c34be6-fa33-46ff-959c-e2919905eeba")
+		)
+		(pin "4"
+			(uuid "c52774ea-f1d0-4f0d-87ac-d47454f354fe")
+		)
+		(pin "2"
+			(uuid "d1a20e96-1ec0-4482-8d8b-d92c232b694e")
+		)
+		(pin "3"
+			(uuid "8549e421-00ac-4de1-85e8-ea64208693e9")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 133.35 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "456c5fdf-f919-42c2-a339-e8ad39af5dfd")
+		(property "Reference" "D98"
+			(at 57.404 126.492 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 123.952 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c33e6e0-536e-400e-aaa9-635ce419ed0c")
+		)
+		(pin "4"
+			(uuid "7bd18950-6a50-4ce1-97d7-d5ad1d49d198")
+		)
+		(pin "2"
+			(uuid "97555132-bd43-4451-8d07-fa7d3cf76ec4")
+		)
+		(pin "3"
+			(uuid "40f6b941-669b-4d1b-be3f-1c6f07f91b10")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D98")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 26.67 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4bc9a0d3-9e6f-4cf8-a407-81e7d72db258")
+		(property "Reference" "D102"
+			(at 84.074 17.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 19.812 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f6b34dfe-ad7c-4762-a8f3-62ddab629251")
+		)
+		(pin "4"
+			(uuid "f6424d49-8969-4c2e-b53c-283edca91171")
+		)
+		(pin "2"
+			(uuid "f1778767-080e-4bce-a201-94efb4d777e2")
+		)
+		(pin "3"
+			(uuid "0f3559d0-0bc6-40cb-8012-cd5a1bf0255f")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 26.67 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5a1a2638-4031-4e53-97d2-1e5dfc3929ce")
+		(property "Reference" "D112"
+			(at 108.204 19.812 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 17.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4b269346-fa7b-4d94-b143-e7ed5a556c45")
+		)
+		(pin "4"
+			(uuid "ac8ec620-50bf-459a-8986-83adf3c4cc2e")
+		)
+		(pin "2"
+			(uuid "0c7182ef-a65a-4cb7-bbd1-ee76f8b03807")
+		)
+		(pin "3"
+			(uuid "9612682c-ad8b-4ed0-8467-7d3c9de7abc6")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 97.79 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63c24666-f2db-4ebc-b819-9f6417fd5cc8")
+		(property "Reference" "D116"
+			(at 108.204 90.932 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 88.392 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "843fef83-2fc8-4bcd-9f58-c5e06070a959")
+		)
+		(pin "4"
+			(uuid "14250409-a48a-4a91-a9b8-25e5b7b4f019")
+		)
+		(pin "2"
+			(uuid "5c64848d-2493-49e0-90a7-5d1e81524d1a")
+		)
+		(pin "3"
+			(uuid "6b51ee31-116c-4921-bcf0-d194064db655")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 133.35 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "726cdf50-7b0d-45f8-b633-b727e09c29a7")
+		(property "Reference" "D88"
+			(at 33.274 123.952 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 126.492 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c9a6882a-48fb-4f44-91ca-3dd9489e333b")
+		)
+		(pin "4"
+			(uuid "2ec73c6a-bba2-4cb6-a515-49a4a17d493e")
+		)
+		(pin "2"
+			(uuid "10d22162-6d13-46fd-86b1-277b84a49cb6")
+		)
+		(pin "3"
+			(uuid "42c3e024-de6c-47ea-b006-c2044f6f4393")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 44.45 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "782f5100-f95e-4ec2-b800-194b2f70ec2c")
+		(property "Reference" "D113"
+			(at 108.204 37.592 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 35.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "40d018a6-d309-43ef-b1b0-676a1aed1ad9")
+		)
+		(pin "4"
+			(uuid "afea8dbb-6bac-4c1e-9d6f-72ba241f7efe")
+		)
+		(pin "2"
+			(uuid "284ed615-4579-4cd6-9063-8093da471aab")
+		)
+		(pin "3"
+			(uuid "9d1f7109-8294-44de-8654-86600fb3e8f6")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 186.69 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "78db7e8c-0a45-4dd2-ac91-99c4048f849c")
+		(property "Reference" "D101"
+			(at 57.404 179.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 177.292 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c25c2692-6c17-4079-91a7-6a099e7275a3")
+		)
+		(pin "4"
+			(uuid "6f669c15-9095-46eb-9753-796cf2aa36f4")
+		)
+		(pin "2"
+			(uuid "d93af81d-041b-4e21-8555-b4c3ff0842b0")
+		)
+		(pin "3"
+			(uuid "97c6c913-9148-42b3-82ba-01c6fb7866f6")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 62.23 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "88c8d3e5-b227-4ecc-a54e-12b6f2a190ac")
+		(property "Reference" "D104"
+			(at 84.074 52.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 55.372 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "469b9f16-ae12-4338-9238-2891b1bad18d")
+		)
+		(pin "4"
+			(uuid "baf14fb4-4e70-4e54-b4f5-bbfe21b9d485")
+		)
+		(pin "2"
+			(uuid "e392b647-47cf-4039-9bac-685205ea9b8f")
+		)
+		(pin "3"
+			(uuid "45205021-307a-4058-9148-1de46fe654c4")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 44.45 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8a03e5d5-b6d1-4c29-b24e-35951191f7e3")
+		(property "Reference" "D83"
+			(at 33.274 35.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 37.592 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "52bc0f8a-4911-45c1-92d1-522c55311ffc")
+		)
+		(pin "4"
+			(uuid "ec8fc013-5a40-4602-aa6a-5aa7d5de53fb")
+		)
+		(pin "2"
+			(uuid "35d20344-0007-48d2-9d99-7c406d709a4d")
+		)
+		(pin "3"
+			(uuid "ed68170b-8260-4348-927b-318c9d94ee16")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 80.01 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8a4d53d7-24b9-4268-95d1-9b797e68b2d4")
+		(property "Reference" "D85"
+			(at 33.274 70.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 73.152 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "77812514-b16a-4bcf-9dc2-8b4f2ad71887")
+		)
+		(pin "4"
+			(uuid "e055130a-d523-4365-b0c4-aea265dd31f0")
+		)
+		(pin "2"
+			(uuid "2ed5d285-d0d2-4982-950b-6250dec111ab")
+		)
+		(pin "3"
+			(uuid "62ddfd55-1248-45e5-abf9-23699a1b0ea2")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 62.23 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b64891d-3a83-426e-9371-c8a79f56d688")
+		(property "Reference" "D94"
+			(at 57.404 55.372 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 52.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8cb1be68-1618-4459-861e-9a862d8e8dc8")
+		)
+		(pin "4"
+			(uuid "95949849-da36-4b61-9165-fbc06ffa62b9")
+		)
+		(pin "2"
+			(uuid "e31dd1b4-1aa8-4063-a8b0-c0f1761ad25c")
+		)
+		(pin "3"
+			(uuid "b853ea79-e484-4f90-9f6e-30ebc8063d34")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 62.23 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8d172c26-c2c6-4387-8dd1-6e0be9eddbb8")
+		(property "Reference" "D84"
+			(at 33.274 52.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 55.372 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "44f0a254-0cae-4af7-97f9-1b32999f74c2")
+		)
+		(pin "4"
+			(uuid "71ef40f2-7a0c-4c0b-a1e9-850072896643")
+		)
+		(pin "2"
+			(uuid "eee45692-7512-4584-938a-8d4e21996b4e")
+		)
+		(pin "3"
+			(uuid "a3703d98-7087-4e07-9095-1bbee36c877e")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 80.01 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "90284b23-c29f-4771-bf36-5fc68f3cf30f")
+		(property "Reference" "D95"
+			(at 57.404 73.152 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 70.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ac552f03-4cb3-4907-b041-2ffcf4423459")
+		)
+		(pin "4"
+			(uuid "5b919c2e-b545-4e87-aa15-d1d63922dafe")
+		)
+		(pin "2"
+			(uuid "c406b1bf-ddf0-4c8f-a4af-49352c33863a")
+		)
+		(pin "3"
+			(uuid "3999a84b-75dd-4237-ac1d-4255bb6fd2a3")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 41.91 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "913d5ec4-55ca-4306-aaee-29f6bb2ed350")
+		(property "Reference" "#PWR042"
+			(at 41.91 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 41.91 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 41.91 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "810157ce-5bc9-49bf-bb64-f93d3e276021")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "96adcd18-c240-4131-898d-930054db0d30")
+		(property "Reference" "#PWR046"
+			(at 92.71 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "76f0e7a6-29e5-47fc-95c9-16643ccce5fd")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 115.57 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9bae964c-9f46-491a-94a4-2012d39f7d21")
+		(property "Reference" "D97"
+			(at 57.404 108.712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 106.172 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bff991d5-94ab-4617-a9ef-032347d1082b")
+		)
+		(pin "4"
+			(uuid "889dd6ba-f9b2-41d7-b8e4-e6f7142bb9b1")
+		)
+		(pin "2"
+			(uuid "bf4bac2b-449b-4ecc-ab6e-16eb2c2b878d")
+		)
+		(pin "3"
+			(uuid "e85f92f6-4fb2-451e-a476-52c8629645d7")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D97")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 168.91 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a49aee9f-34b8-41e7-bf2e-39a1cd5282b9")
+		(property "Reference" "D100"
+			(at 57.404 162.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 159.512 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53c30574-5c23-49c0-83e3-c6730faa1e2a")
+		)
+		(pin "4"
+			(uuid "69ed322c-3609-4d5a-a2bd-42d0b822de51")
+		)
+		(pin "2"
+			(uuid "0f28872f-2ce6-4dd6-b044-31401ce61fe2")
+		)
+		(pin "3"
+			(uuid "693a5663-b8f9-41c1-bfa0-ff4af646b1de")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 80.01 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ab43d693-680d-4673-9356-00cd71fc8c54")
+		(property "Reference" "D115"
+			(at 108.204 73.152 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 70.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8a8bda71-8b5f-4cc6-9a98-8c9437d3d43b")
+		)
+		(pin "4"
+			(uuid "ddbcc120-d3da-4a82-bee7-7d8f520db034")
+		)
+		(pin "2"
+			(uuid "f03fcbbc-4c48-4eae-af31-cb8d8965aa6f")
+		)
+		(pin "3"
+			(uuid "a18c5b83-a24d-4d85-8192-074f7bf21639")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aedff890-688f-4538-bfd5-bf4229d15f18")
+		(property "Reference" "D110"
+			(at 84.074 159.512 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 162.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89bf116b-748b-4a61-912b-a81af6172b2c")
+		)
+		(pin "4"
+			(uuid "cdd29df1-c774-4c55-9bb7-d9da7869bd36")
+		)
+		(pin "2"
+			(uuid "f94c3747-8710-49d6-a685-f6d83ad9a747")
+		)
+		(pin "3"
+			(uuid "fdaecceb-7cb5-410a-9d7e-6482a4ad69e7")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0d9f4db-af37-4c60-a3ac-5a8ca97c5f85")
+		(property "Reference" "#PWR045"
+			(at 88.9 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ee536c87-b6f6-488e-b98e-ba73d623bb44")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 17.78 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b53f41e8-9429-46ae-ae88-a55cb3a55bea")
+		(property "Reference" "#PWR040"
+			(at 17.78 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 17.78 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 17.78 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "72b492f6-5785-4e80-a72a-35fb4cd14f96")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 115.57 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd5dfb67-e70d-490d-9136-3ca6725c8dd5")
+		(property "Reference" "D107"
+			(at 84.074 106.172 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 108.712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ec250b7a-96f2-457f-92c4-1522bfba288c")
+		)
+		(pin "4"
+			(uuid "6195fb50-b377-48ba-b724-c1fecc244653")
+		)
+		(pin "2"
+			(uuid "bf32ac7b-9cd6-4f7c-afd8-fa7a3f422b2b")
+		)
+		(pin "3"
+			(uuid "26ff0093-bafb-4561-bdfd-131d0c87dcbf")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bdddbf8e-6c0b-4761-97de-4b701a7eeead")
+		(property "Reference" "D106"
+			(at 84.074 88.392 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 90.932 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "831c00e6-7275-4564-9672-ca085ba891e6")
+		)
+		(pin "4"
+			(uuid "59d81299-a2d7-4349-b732-504ceb09f0fc")
+		)
+		(pin "2"
+			(uuid "24f1a896-adb1-42f9-b7d1-f493bf52bd48")
+		)
+		(pin "3"
+			(uuid "12d8b674-a798-4738-a6e5-9a4f6699587e")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 133.35 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bee6eec4-7c30-4455-ad4a-432955ca3bbf")
+		(property "Reference" "D108"
+			(at 84.074 123.952 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 126.492 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f23289d-26e5-4a9c-8d20-e7efab3fd364")
+		)
+		(pin "4"
+			(uuid "eb8cdf6f-82fd-4b53-9a94-0c397bd68ce3")
+		)
+		(pin "2"
+			(uuid "a9418543-d026-414a-aaba-21a7aba5cab4")
+		)
+		(pin "3"
+			(uuid "372650e6-0a88-4eff-876c-ae500e37286b")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 44.45 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8389208-fb06-4f11-9623-972dd016d9fc")
+		(property "Reference" "D93"
+			(at 57.404 37.592 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 35.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2add3082-825e-4f73-a8e9-fec3e8a5c4a9")
+		)
+		(pin "4"
+			(uuid "c7f1df5b-f09f-4e68-a12f-263c52ae3fb7")
+		)
+		(pin "2"
+			(uuid "350d42bb-9161-492e-9495-ea2d13007b75")
+		)
+		(pin "3"
+			(uuid "a07724cc-91bb-4777-813d-2450a9cd87d9")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 113.03 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8cefe05-5601-4387-b225-4e3fbaa269f6")
+		(property "Reference" "#PWR047"
+			(at 113.03 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 113.03 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 113.03 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b42a6b9c-5611-4358-8b07-9d274cbdc57f")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cb3430a9-d653-4720-b7f8-5735ffc7eb42")
+		(property "Reference" "#PWR041"
+			(at 38.1 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "99654103-fff1-4295-8731-142c3667a50c")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 62.23 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d48e5a07-936a-4b0a-8fa4-853c22f8f890")
+		(property "Reference" "#PWR043"
+			(at 62.23 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 62.23 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 62.23 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "aa42cf72-6a0e-4454-adc2-a056ced7e932")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 186.69 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5400d92-6122-47d0-8d84-f44ed3d69a83")
+		(property "Reference" "D121"
+			(at 108.204 179.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 177.292 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "529b5a42-07dd-406c-98e5-4762adb51216")
+		)
+		(pin "4"
+			(uuid "d4f0ec14-769d-4498-889c-9327f06a5972")
+		)
+		(pin "2"
+			(uuid "c3645a57-5108-4628-83b2-515906e8f505")
+		)
+		(pin "3"
+			(uuid "96dbecce-7a0e-46b4-a423-8fbfcbb1fdaf")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 102.87 168.91 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d55e741a-51c9-4abc-9549-38bc3d5f46f7")
+		(property "Reference" "D120"
+			(at 108.204 162.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 108.204 159.512 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 95.25 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 93.345 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 102.87 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "10c820d5-72b8-4b6f-8099-ec74bd022b0c")
+		)
+		(pin "4"
+			(uuid "a49f0c06-ca0f-4792-a093-ad0916bf61b5")
+		)
+		(pin "2"
+			(uuid "498d5a1c-54fd-4385-9d36-db91b6f7b57a")
+		)
+		(pin "3"
+			(uuid "a1beb2b7-f681-4f90-9796-e7d83c0a6df6")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e09738a0-9e62-4428-8036-6581c5e44cb0")
+		(property "Reference" "D90"
+			(at 33.274 159.512 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 162.052 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d0dac3c2-e7d6-49c2-beb6-11fb230f6c81")
+		)
+		(pin "4"
+			(uuid "2fe18864-6c9d-42fc-a039-5e41d96db576")
+		)
+		(pin "2"
+			(uuid "9ab10283-ebd0-473a-bbcf-e3f7fd245de7")
+		)
+		(pin "3"
+			(uuid "022b6358-5760-4bf5-80ca-73a30b325a99")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 97.79 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ed550fbf-b7b1-49c0-9ee2-6374a889f2bf")
+		(property "Reference" "D96"
+			(at 57.404 90.932 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 88.392 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ddc1c9c2-ca1d-4c1e-9409-3965a3eb0ead")
+		)
+		(pin "4"
+			(uuid "6c4bfe5a-734b-4466-bda2-3b6f44648eb0")
+		)
+		(pin "2"
+			(uuid "a7b3badb-ec22-42b4-80e5-0310a6e30bc8")
+		)
+		(pin "3"
+			(uuid "66decda2-45e9-41b0-a315-2ec362f79046")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 151.13 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eec3ac71-3c0d-4329-b5c9-71df43e2ae6a")
+		(property "Reference" "D99"
+			(at 57.404 144.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 141.732 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "79352043-ceb2-4d72-87d8-00577762cf61")
+		)
+		(pin "4"
+			(uuid "f72a0486-5860-45b8-927a-c0009cb43d95")
+		)
+		(pin "2"
+			(uuid "353b6d9a-2d3c-4b78-b8e6-573444395311")
+		)
+		(pin "3"
+			(uuid "6c8962ed-6d92-4656-adaa-ef36f5248032")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 27.94 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6c23492-16d9-44f0-b249-c8c9ab4c75a0")
+		(property "Reference" "D86"
+			(at 33.274 88.392 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 33.274 90.932 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 35.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 37.465 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 27.94 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f9e9359-b159-41d3-a12b-59e8c70aff95")
+		)
+		(pin "4"
+			(uuid "85a82ef0-5842-4f5a-80e0-8126fe260182")
+		)
+		(pin "2"
+			(uuid "9200e9b0-7bd9-4d64-acad-b817dfdc8e6e")
+		)
+		(pin "3"
+			(uuid "49165e29-5295-442e-b988-d85cff933a91")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 52.07 26.67 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6c69c39-592a-4a80-a6b9-affc0ca3b1f7")
+		(property "Reference" "D92"
+			(at 57.404 19.812 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 57.404 17.272 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 44.45 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 42.545 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 52.07 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0cea7047-6990-4341-8861-4eddb96135f7")
+		)
+		(pin "4"
+			(uuid "9d361a1b-2b41-4f7c-80fd-00005478aee1")
+		)
+		(pin "2"
+			(uuid "5f783fb2-ff9a-4999-9baa-15fb064405a3")
+		)
+		(pin "3"
+			(uuid "9290c027-a9e1-4e0f-96f6-c9a998d59f8d")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 78.74 186.69 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f888b2f8-0803-434a-8be0-6dd07102fb8c")
+		(property "Reference" "D111"
+			(at 84.074 177.292 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 84.074 179.832 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 86.36 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 88.265 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 78.74 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e58f943c-7b46-419d-a4ba-987e1f2ddb38")
+		)
+		(pin "4"
+			(uuid "eb172584-3e27-4b32-8501-f1a89954f312")
+		)
+		(pin "2"
+			(uuid "76d10b1f-4024-4333-b9ca-5b7d08ddda76")
+		)
+		(pin "3"
+			(uuid "50a3b2f8-5b45-4e7b-9228-215a065187b7")
+		)
+		(instances
+			(project "cybdopixel"
+				(path "/d58e5939-dbdd-424e-a685-be9628776ae2/1c5f5fe7-aab8-4f04-83e7-aed4b248a740"
+					(reference "D111")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
